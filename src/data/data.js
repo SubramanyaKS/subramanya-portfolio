@@ -1,5 +1,5 @@
 import { links, skillImage } from "../utils/constant";
-import { Mail, X,Linkedin, Github, Youtube,Facebook,Instagram} from "lucide-react";
+import { Mail, X, Linkedin, Github, Youtube, Facebook, Instagram } from "lucide-react";
 
 export const projectsdata = [
   {
@@ -7,178 +7,128 @@ export const projectsdata = [
     title: "Pocket AI",
     subtitle: "Offline Mobile AI Assistant",
     description: "An offline-first mobile AI assistant powered by on-device GGUF inference via embedded llama.cpp. Features full-duplex voice interaction (STT/TTS), local SQLite chat storage, and offline function calling for native device tools (alarms, battery diagnostics, reminders, and flashlight).",
-    image: "./images/ai.jpg",
+    image: "/images/ai.jpg",
     techStack: ["Flutter", "Dart", "llama.cpp", "SQLite", "Riverpod"],
+    categories: ["ai", "mobile"],
     githubLink: "https://github.com/SubramanyaKS/PocketAI",
     websiteLink: null,
-    downloadLink: null
+    downloadLink: null,
   },
   {
     id: 2,
     title: "PhrasePic",
     subtitle: "Generative AI Image Generation Platform",
     description: "Application that generates images based on natural language prompts. Developed with Next.js, React, and Stability AI's Stable Diffusion model API hosted on Hugging Face.",
-    image: "./images/phrasepics.png",
+    image: "/images/phrasepics.png",
     techStack: ["Next.js", "React", "Generative AI", "Hugging Face"],
+    categories: ["ai", "web"],
     githubLink: "https://github.com/SubramanyaKS/PhrasePic",
     websiteLink: null,
-    downloadLink: null
+    downloadLink: null,
   },
   {
     id: 3,
     title: "Gemini SQL Interface",
-    subtitle: "An AI based SQL Interface",
-    description: "A compact, production-minded Streamlit application that converts natural-language questions into SQL using Google's Gemini API and executes safe, read-mostly queries against a Relational database.",
-    image: "./images/text-sql.png",
-    techStack: ["Python", "Streamlit", "SQL","GEMINI"],
+    subtitle: "AI-Powered SQL Interface",
+    description: "A compact, production-minded Streamlit application that converts natural-language questions into SQL using Google's Gemini API and executes safe, read-mostly queries against a relational database.",
+    image: "/images/text-sql.png",
+    techStack: ["Python", "Streamlit", "SQL", "Gemini AI"],
+    categories: ["ai", "web"],
     githubLink: "https://github.com/SubramanyaKS/gemini-sql-interface",
     websiteLink: null,
-    downloadLink: null
+    downloadLink: null,
   },
   {
     id: 4,
-    title: "PhaseBot",
-    subtitle: "Flutter based AI chatbot",
-    description: "PhraseBot is a Flutter-based AI chatbot that provides real-time conversations using Google gemini API. It also features user authentication with Supabase for a secure and personalized experience.",
-    image: "./images/phrasebot.png",
-    techStack: ["Flutter", "Generative AI", "Gemini"],
+    title: "PhraseBot",
+    subtitle: "Flutter-Based AI Chatbot",
+    description: "PhraseBot is a Flutter-based AI chatbot that provides real-time conversations using Google's Gemini API. It also features user authentication with Supabase for a secure and personalized experience.",
+    image: "/images/phrasebot.png",
+    techStack: ["Flutter", "Dart", "Supabase", "Gemini AI"],
+    categories: ["ai", "mobile"],
     githubLink: "https://github.com/SubramanyaKS/phrasebot",
-    websiteLink:null,
-    downloadLink: null
+    websiteLink: null,
+    downloadLink: null,
   },
   {
     id: 5,
     title: "Weather Application",
     subtitle: "Real-Time Weather Web App",
     description: "Responsive web application utilizing the OpenWeatherMap API to fetch live weather details, forecasts, and atmospheric conditions for global cities.",
-    image: "./images/weather.jpg",
+    image: "/images/weather.jpg",
     techStack: ["React JS", "Bootstrap", "REST API"],
+    categories: ["web"],
     githubLink: "https://github.com/SubramanyaKS/Weather-app/",
     websiteLink: "https://subramanyaks.github.io/Weather-app",
-    downloadLink: null
+    downloadLink: null,
   },
   {
     id: 6,
     title: "TalkTranslo",
-    subtitle: "Flutter based Translation App",
+    subtitle: "Flutter-Based Translation App",
     description: "TalkTranslo is a comprehensive Flutter-based translator application that supports real-time text translation, voice translation, image text recognition and translation, and multi-language text-to-speech capabilities.",
-    image: "./images/media.jpg",
-    techStack: ["Flutter", "Speech API", "Mobile Dev"],
+    image: "/images/media.jpg",
+    techStack: ["Flutter", "Dart", "Speech API", "Mobile Dev"],
+    categories: ["mobile"],
     githubLink: "https://github.com/SubramanyaKS/talktranslo",
     websiteLink: null,
-    downloadLink: null
+    downloadLink: null,
   },
-  
-]
-export const programskills = [
-  {
-    id: 1,
-    image: skillImage.c
-  },
-  {
-    id: 2,
-    image: skillImage.java
-  },
-  {
-    id: 3,
-    image: skillImage.python
-  }
-]
+];
 
+export const programskills = [
+  { id: 1, name: "C", image: skillImage.c },
+  { id: 2, name: "Java", image: skillImage.java },
+  { id: 3, name: "Python", image: skillImage.python },
+  { id: 4, name: "Dart", image: skillImage.dart },
+];
 
 export const databaseskills = [
-  {
-    id: 1,
-    image: skillImage.mysql
-  },
-  {
-    id: 2,
-    image: skillImage.mongodb
-  },
-  {
-    id:3,
-    image:skillImage.postgres
-  }
-]
+  { id: 1, name: "MySQL", image: skillImage.mysql },
+  { id: 2, name: "MongoDB", image: skillImage.mongodb },
+  { id: 3, name: "PostgreSQL", image: skillImage.postgres },
+  { id: 4, name: "SQLite", image: skillImage.sqlite },
+  { id: 5, name: "Supabase", image: skillImage.supabase },
+];
 
 export const webskills = [
-  {
-    id: 1,
-    image: skillImage.css
-  },
-  {
-    id: 2,
-    image: skillImage.html
-  },
-  {
-    id: 3,
-    image: skillImage.javascript
-  },
-  {
-    id: 4,
-    image: skillImage.react
-  }
-]
+  { id: 1, name: "HTML5", image: skillImage.html },
+  { id: 2, name: "CSS3", image: skillImage.css },
+  { id: 3, name: "JavaScript", image: skillImage.javascript },
+  { id: 4, name: "React", image: skillImage.react },
+  { id: 5, name: "Next.js", image: skillImage.nextjs },
+];
 
 export const ide = [
-  {
-    id: 1,
-    image: skillImage.vscode
-  },
-  {
-    id: 2,
-    image: skillImage.eclipse
-  }
-]
+  { id: 1, name: "VS Code", image: skillImage.vscode },
+  { id: 2, name: "Eclipse", image: skillImage.eclipse },
+];
 
 export const framework = [
-  {
-    id: 1,
-    image: skillImage.node
-  },
-  {
-    id: 2,
-    image: skillImage.bootstrap
-  },
-  {
-    id: 3,
-    image: skillImage.reactnative
-
-  },
-  {
-    id: 4,
-    image: skillImage.flask
-  },
-  {
-    id: 5,
-    image: skillImage.django
-  }
-]
+  { id: 1, name: "Flutter", image: skillImage.flutter },
+  { id: 2, name: "Node.js", image: skillImage.node },
+  { id: 3, name: "Bootstrap", image: skillImage.bootstrap },
+  { id: 4, name: "React Native", image: skillImage.reactnative },
+  { id: 5, name: "Streamlit", image: skillImage.streamlit },
+  { id: 6, name: "Flask", image: skillImage.flask },
+  { id: 7, name: "Django", image: skillImage.django },
+];
 
 export const other = [
-  {
-    id: 1,
-    image: skillImage.git
-  },
-  {
-    id: 2,
-    image: skillImage.android
-  },
-  {
-    id: 3,
-    image: skillImage.postman
-  }
-]
+  { id: 1, name: "Git", image: skillImage.git },
+  { id: 2, name: "Android", image: skillImage.android },
+  { id: 3, name: "Postman", image: skillImage.postman },
+];
 
 export const aboutdetails = {
   name: "Subramanya KS",
-  image: "./images/subbu.png",
+  image: "/images/subbu.png",
   resumeLink: links.resumeLink,
   tagline: "Learner|Programmer|Developer",
-description: `A frontend developer based in Karnataka, India. I currently work at Infosys.
+  description: `A frontend developer based in Karnataka, India. I currently work at Infosys.
 I’m passionate about continuously upgrading my skills and getting my hands dirty with new technologies. I strive to be better than the previous day by learning, experimenting, and applying new ideas to my work.
-I’m always open to new ideas and enjoy collaborating, sharing knowledge, and learning from others—while helping them grow as well`
-}
+I’m always open to new ideas and enjoy collaborating, sharing knowledge, and learning from others—while helping them grow as well`,
+};
 
 export const experiencedata = [
   {
@@ -190,7 +140,7 @@ export const experiencedata = [
     location: "Karnataka, India",
     description: "Contributing to enterprise frontend and web development, building scalable, responsive user interfaces using modern JavaScript and React ecosystem, and collaborating with cross-functional engineering teams.",
     techStack: ["React JS", "JavaScript", "HTML5/CSS3", "REST APIs", "Git"],
-    image: "./images/infosys-logo.png",
+    image: "/images/infosys-logo.png",
     githubLink: null,
   },
   {
@@ -202,7 +152,7 @@ export const experiencedata = [
     location: "Remote",
     description: "Developed a Django-based REST API for 'Ayucare Management'. Gained hands-on industry experience building structured backend services, database schema design, and API endpoint integration.",
     techStack: ["Django", "Python", "REST API", "Database Design"],
-    image: "./images/ekatvaI.jpg",
+    image: "/images/ekatvaI.jpg",
     githubLink: "https://github.com/SubramanyaKS/AyuCareManagement/",
   },
   {
@@ -214,10 +164,11 @@ export const experiencedata = [
     location: "Remote",
     description: "Built the 'Basic Banking System' project demonstrating core banking transactions, account flow simulation, user balance updates, and responsive frontend design.",
     techStack: ["JavaScript", "HTML5", "CSS3", "Web Design"],
-    image: "./images/Thesparks.jpg",
+    image: "/images/Thesparks.jpg",
     githubLink: "https://github.com/SubramanyaKS/Task1-BasicBankingSystem/",
-  }
-]
+  },
+];
+
 export const socialIcon = [
   {
     id: 1,
@@ -233,7 +184,7 @@ export const socialIcon = [
     className: "github social",
     icon: Github,
     iconClass: "fa-flip",
-    label:"github",
+    label: "github",
   },
   {
     id: 3,
@@ -241,7 +192,7 @@ export const socialIcon = [
     className: "youtube social",
     icon: Youtube,
     iconClass: "fa-beat",
-    label:"youtube",
+    label: "youtube",
   },
   {
     id: 4,
@@ -249,7 +200,7 @@ export const socialIcon = [
     className: "twitter social",
     icon: X,
     iconClass: "fa-shake",
-    label:"twitter",
+    label: "twitter",
   },
   {
     id: 5,
@@ -257,7 +208,7 @@ export const socialIcon = [
     className: "facebook social",
     icon: Facebook,
     iconClass: "fa-fade",
-    label:"facebook",
+    label: "facebook",
   },
   {
     id: 6,
@@ -265,7 +216,7 @@ export const socialIcon = [
     className: "instagram social",
     icon: Instagram,
     iconClass: "fa-spin",
-    label:"instagram",
+    label: "instagram",
   },
   {
     id: 7,
@@ -273,20 +224,21 @@ export const socialIcon = [
     className: "gmail social",
     icon: Mail,
     iconClass: "fa-beat-fade",
-    label:"gmail",
-  }
-
-]
+    label: "gmail",
+  },
+];
 
 export const headerdata = {
-  image: "./images/avatar.png",
+  image: "/images/avatar.png",
   name: "SUBRAMANYA K S",
-  typedarr: ["Learner",
+  typedarr: [
+    "Learner",
     "Developer",
     "Simple Coder",
     "MERN Stack Developer",
-    "Open Source Contributor"]
-}
+    "Open Source Contributor",
+  ],
+};
 
 export const educationdata = [
   {
@@ -296,7 +248,7 @@ export const educationdata = [
     course: "Bachelor of Engineering (B.E.)",
     specification: "Information Science and Engineering",
     year: "2018 - 2022",
-    status: "Graduated"
+    status: "Graduated",
   },
   {
     id: 2,
@@ -305,7 +257,7 @@ export const educationdata = [
     course: "Pre-University / 12th Standard",
     specification: "PCMB / Science",
     year: "2016 - 2018",
-    status: "Completed"
+    status: "Completed",
   },
   {
     id: 3,
@@ -314,6 +266,6 @@ export const educationdata = [
     course: "Secondary School Leaving Certificate (SSLC / 10th)",
     specification: "General High School Studies",
     year: "2015 - 2016",
-    status: "Completed"
-  }
-]
+    status: "Completed",
+  },
+];

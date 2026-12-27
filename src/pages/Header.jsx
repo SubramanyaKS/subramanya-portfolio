@@ -1,6 +1,5 @@
 import React from "react";
 import { ReactTyped } from "react-typed";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Row, Col, Container } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
 import SocialMediaIcons from "../components/SocialMediaIcons";

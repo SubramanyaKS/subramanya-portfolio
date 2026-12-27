@@ -100,8 +100,11 @@ const Skills = () => {
                     </div>
 
                     <div className="bento-card-grid">
-                      {catGroup.skills.map((skill) => (
-                        <SkillsCard key={`${catGroup.category}-${skill.id}`} data={skill} />
+                      {catGroup.skills.map((skill, sIdx) => (
+                        <SkillsCard
+                          key={`${catGroup.category}-${skill.name || skill.id}-${sIdx}`}
+                          data={skill}
+                        />
                       ))}
                     </div>
                   </div>
@@ -114,7 +117,7 @@ const Skills = () => {
         {/* Bottom Highlights Row */}
         <div className="skills-stats-row mt-5">
           <div className="stat-pill">
-            <span className="stat-number">20+</span>
+            <span className="stat-number">25+</span>
             <span className="stat-desc">Technologies & Tools</span>
           </div>
           <div className="stat-divider" />
