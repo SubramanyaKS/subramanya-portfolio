@@ -1890,3 +1890,63 @@ body {
   0%, 80%, 100% { transform: scale(0); opacity: 0.4; }
   40% { transform: scale(1); opacity: 1; }
 }
+
+
+/* ==========================================================================
+   Modern Section Heading & Project Filter Count Badge
+   ========================================================================== */
+.modern-section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.section-heading-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.heading-bracket {
+  font-family: 'JetBrains Mono', monospace !important;
+  color: #22d3ee;
+  font-weight: 600;
+  font-size: 0.85em;
+  opacity: 0.9;
+}
+
+.heading-text {
+  background: linear-gradient(135deg, #ffffff 35%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heading-underline {
+  width: 64px;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, transparent, #22d3ee, transparent);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.5);
+}
+
+.project-filter-count {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 9999px;
+  background: rgba(34, 211, 238, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(34, 211, 238, 0.22);
+}
+
+.skills-tab-btn.active .project-filter-count {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.28);
+}

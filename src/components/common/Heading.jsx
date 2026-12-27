@@ -1,10 +1,16 @@
-import React from 'react'
+import React from "react";
 
-const Heading = ({title}) => {
+const Heading = ({ title }) => {
   return (
-    <h1 className="text-center mb-5" style={{ color: "#00ddff" }}>&nbsp; &lt; {title}. /&gt;
-    </h1>
-  )
-}
+    <div className="modern-section-heading text-center mb-5">
+      <h1 className="section-heading-title">
+        <span className="heading-bracket">&lt;</span>
+        <span className="heading-text">{title.trim()}</span>
+        <span className="heading-bracket">/&gt;</span>
+      </h1>
+      <div className="heading-underline" />
+    </div>
+  );
+};
 
-export default Heading
+export default Heading;
