@@ -1,6 +1,3 @@
-import chat from '../assets/chatbot.png';
-import user from '../assets/user.png';
-
 export const rules = {
   greetings: ["hi", "hello", "hey", "greetings", "howdy", "sup", "good morning", "good evening", "good afternoon"],
   name: ["who are you", "what is your name", "what's your name", "your name", "who made you", "bot name"],
@@ -26,9 +23,4 @@ export const responses = {
   contact: "You can reach Subramanya directly at:\n• **Email:** subramanyaks22@gmail.com\n• **LinkedIn:** linkedin.com/in/subramanyakshebbar\n• **GitHub:** github.com/SubramanyaKS\nOr use the Contact page form on this website!",
   help: "You can ask me questions like:\n1. 'What are his skills?'\n2. 'Tell me about Pocket AI or PhraseBot'\n3. 'Where does he work?'\n4. 'Tell me about his projects'\n5. 'How can I contact him?'",
   fallback: "I'm not completely sure about that, but you can ask me about Subramanya's **skills**, **projects**, **experience**, **education**, or **contact info**. Alternatively, feel free to email him directly at subramanyaks22@gmail.com!"
-};
-
-export const chatbotImages = {
-  chatbot: chat,
-  user: user,
 };
