@@ -1,54 +1,28 @@
 import React from "react";
-import { Container } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
 import { Home, ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
 
 const NotFound = () => {
   return (
-    <section
-      className="d-flex align-items-center justify-content-center py-5"
-      style={{ minHeight: "75vh" }}
-    >
-      <Container className="text-center">
+    <section className="flex items-center justify-center py-16 min-h-[75vh]">
+      <div className="max-w-xl mx-auto px-4 text-center w-full">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="mx-auto p-5"
-          style={{
-            maxWidth: "520px",
-            background: "rgba(15, 23, 42, 0.75)",
-            backdropFilter: "blur(14px)",
-            border: "1px solid rgba(34, 211, 238, 0.2)",
-            borderRadius: "20px",
-          }}
+          className="p-8 sm:p-12 rounded-2xl border border-cyan-400/20 bg-slate-900/75 backdrop-blur-md"
         >
-          <p
-            className="mb-2"
-            style={{
-              fontFamily: "'JetBrains Mono', monospace",
-              color: "#22d3ee",
-              fontSize: "0.9rem",
-              letterSpacing: "0.08em",
-            }}
-          >
+          <p className="mb-2 font-mono text-cyan-400 text-sm tracking-widest">
             &gt; ERROR 404
           </p>
-          <h1
-            className="mb-3"
-            style={{
-              fontSize: "clamp(2.2rem, 5vw, 3rem)",
-              fontWeight: 800,
-              color: "#f8fafc",
-            }}
-          >
+          <h1 className="mb-3 text-4xl sm:text-5xl font-extrabold text-slate-50">
             Page Not Found
           </h1>
-          <p className="mb-4" style={{ color: "#94a3b8", lineHeight: 1.6 }}>
+          <p className="mb-6 text-slate-400 leading-relaxed">
             The page you're looking for doesn't exist or has been moved. Let's get you back to the portfolio.
           </p>
-          <div className="d-flex flex-wrap justify-content-center gap-3">
+          <div className="flex flex-wrap justify-center gap-3">
             <NavLink to="/" className="hero-btn hero-btn-primary">
               <Home size={16} />
               <span>Back to Home</span>
@@ -59,7 +33,7 @@ const NotFound = () => {
             </NavLink>
           </div>
         </motion.div>
-      </Container>
+      </div>
     </section>
   );
 };

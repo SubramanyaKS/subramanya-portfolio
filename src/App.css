@@ -323,7 +323,7 @@ body {
   z-index: 1000;
 }
 
-.modern-navbar .navbar-brand.navbar-logo {
+.modern-navbar .navbar-logo {
   font-size: 1.25rem;
   font-weight: 700;
   color: #22d3ee !important;
@@ -331,6 +331,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 2px;
+  text-decoration: none;
 }
 
 .modern-navbar .nav-link {
@@ -339,6 +340,9 @@ body {
   font-weight: 500;
   padding: 0.5rem 0.85rem !important;
   border-radius: 8px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
   transition: all 0.2s ease;
 }
 

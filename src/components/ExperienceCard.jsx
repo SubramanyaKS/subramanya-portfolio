@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Briefcase, Calendar, MapPin, Github, ExternalLink } from "lucide-react";
+import { Briefcase, Calendar, MapPin, Github } from "lucide-react";
 import SkillPill from "./common/SkillPill";
 
 const ExperienceCard = ({ data }) => {
@@ -36,15 +36,15 @@ const ExperienceCard = ({ data }) => {
 
       {data.location && (
         <div className="exp-location mb-3">
-          <MapPin size={14} className="text-muted-icon" />
+          <MapPin size={14} className="text-slate-400" />
           <span>{data.location}</span>
         </div>
       )}
 
-      <p className="exp-description mb-3">{data.description}</p>
+      <p className="exp-description mb-4">{data.description}</p>
 
       {data.techStack && data.techStack.length > 0 && (
-        <div className="exp-tech-row mb-3">
+        <div className="exp-tech-row mb-4">
           {data.techStack.map((tech, idx) => (
             <SkillPill key={`${tech}-${idx}`} text={tech} />
           ))}
@@ -52,7 +52,7 @@ const ExperienceCard = ({ data }) => {
       )}
 
       {data.githubLink && (
-        <div className="exp-actions mt-auto pt-2">
+        <div className="exp-actions mt-auto pt-3">
           <a
             href={data.githubLink}
             target="_blank"

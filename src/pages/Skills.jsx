@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
 import {
   programskills,
   databaseskills,
@@ -11,7 +10,7 @@ import {
 import SkillsCard from "../components/SkillsCard";
 import Heading from "../components/common/Heading";
 import { motion, AnimatePresence } from "framer-motion";
-import { Code, Database, Globe, Wrench, Layers, Terminal, Sparkles } from "lucide-react";
+import { Code, Database, Globe, Wrench, Layers, Sparkles } from "lucide-react";
 
 const categories = [
   { id: "all", label: "All Skills", icon: Sparkles },
@@ -42,11 +41,11 @@ const Skills = () => {
   const currentDisplay = getFilteredSkills();
 
   return (
-    <section className="skills-page py-5" id="skills">
+    <section className="skills-page py-12" id="skills">
       <Heading title="Technical Skills" />
-      <Container className="py-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
         {/* Intro Tagline */}
-        <div className="text-center mb-4">
+        <div className="text-center mb-6">
           <p className="skills-intro-text mx-auto">
             A comprehensive overview of programming languages, libraries, databases, and developer tools
             I leverage to build robust and scalable products.
@@ -54,7 +53,7 @@ const Skills = () => {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="skills-filter-tabs mb-5">
+        <div className="skills-filter-tabs mb-10">
           {categories.map((tab) => {
             const Icon = tab.icon;
             const isActive = activeTab === tab.id;
@@ -81,16 +80,16 @@ const Skills = () => {
             exit={{ opacity: 0, y: -15 }}
             transition={{ duration: 0.3 }}
           >
-            <Row className="g-4 justify-content-center">
-              {currentDisplay.map((catGroup, idx) => (
-                <Col
-                  key={catGroup.category}
-                  xs={12}
-                  md={activeTab === "all" ? 6 : 12}
-                  lg={activeTab === "all" ? 4 : 8}
-                  className="d-flex"
-                >
-                  <div className="w-100 modern-skills-bento-card">
+            <div
+              className={
+                activeTab === "all"
+                  ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+                  : "max-w-3xl mx-auto"
+              }
+            >
+              {currentDisplay.map((catGroup) => (
+                <div key={catGroup.category} className="w-full flex">
+                  <div className="w-full modern-skills-bento-card">
                     <div className="bento-card-header">
                       <span className="bento-badge">&lt;/&gt;</span>
                       <h3 className="bento-title">{catGroup.category}</h3>
@@ -108,14 +107,14 @@ const Skills = () => {
                       ))}
                     </div>
                   </div>
-                </Col>
+                </div>
               ))}
-            </Row>
+            </div>
           </motion.div>
         </AnimatePresence>
 
         {/* Bottom Highlights Row */}
-        <div className="skills-stats-row mt-5">
+        <div className="skills-stats-row mt-12">
           <div className="stat-pill">
             <span className="stat-number">25+</span>
             <span className="stat-desc">Technologies & Tools</span>
@@ -131,7 +130,7 @@ const Skills = () => {
             <span className="stat-desc">API Integrations</span>
           </div>
         </div>
-      </Container>
+      </div>
     </section>
   );
 };

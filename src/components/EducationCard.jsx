@@ -18,7 +18,7 @@ const EducationCard = ({ data, index }) => {
       <div className="edu-card-top">
         <div className="edu-icon-badge">{getIcon()}</div>
         <div className="edu-header-text">
-          <div className="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="edu-course-title">{data.course}</h3>
             <span className="edu-year-badge">
               <Calendar size={13} />
@@ -30,16 +30,16 @@ const EducationCard = ({ data, index }) => {
         </div>
       </div>
 
-      <div className="edu-card-footer mt-3 pt-3">
+      <div className="edu-card-footer mt-4 pt-4">
         {data.specification && (
           <div className="edu-spec-badge">
             <Award size={14} className="text-emerald" />
-            <span>Specialization: <strong>{data.specification}</strong></span>
+            <span>
+              Specialization: <strong>{data.specification}</strong>
+            </span>
           </div>
         )}
-        {data.status && (
-          <span className="edu-status-pill">{data.status}</span>
-        )}
+        {data.status && <span className="edu-status-pill">{data.status}</span>}
       </div>
     </motion.div>
   );

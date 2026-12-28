@@ -6,11 +6,11 @@ function SocialMediaIcons() {
   const activeIcons = socialIcon.filter((data) => Boolean(data.href && data.href.trim()));
 
   return (
-    <div className="d-flex flex-wrap">
+    <div className="flex flex-wrap items-center gap-1">
       {activeIcons.map((data) => (
         <div key={data.id}>
           <IconContainer
-            containerClass={'icon-container'}
+            containerClass="icon-container"
             href={data.href}
             className={data.className}
             Icon={data.icon}

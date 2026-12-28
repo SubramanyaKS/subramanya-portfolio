@@ -6,9 +6,10 @@
 [![GitHub issues](https://img.shields.io/github/issues/SubramanyaKS/subramanya-portfolio?style=for-the-badge)](https://github.com/SubramanyaKS/subramanya-portfolio/issues)
 ![React 19](https://img.shields.io/badge/React-19.0.0-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite 7](https://img.shields.io/badge/Vite-7.0.6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.0-black?style=for-the-badge&logo=framer&logoColor=blue)
 
-A modern, high-performance developer portfolio built with **React 19**, **Vite**, and **Framer Motion** — showcasing my software engineering experience, full-stack projects, and technical skill set.
+A modern, high-performance developer portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, and **Framer Motion** — showcasing my software engineering experience, full-stack projects, and technical skill set.
 
 🌐 **Live Demo:** [https://subramanya-portfolio.netlify.app](https://subramanya-portfolio.netlify.app)
 
@@ -17,13 +18,13 @@ A modern, high-performance developer portfolio built with **React 19**, **Vite**
 ## ✨ Features
 
 - **🎨 Modern Developer Aesthetic:** Grounded in a dark slate cyberpunk palette (`#020617`) with glassmorphism, glowing cyan accents, and dual typography (**Plus Jakarta Sans** for UI & **JetBrains Mono** for code and terminal elements).
-- **⚡ Lightning-Fast Performance:** Powered by Vite 7 with modular code splitting and asset hashing.
+- **⚡ Lightning-Fast Performance & SEO:** Powered by Vite 7 with `React.lazy` route-level code splitting, asset hashing, Open Graph & Twitter Card meta tags, automatic scroll-to-top navigation, and a custom 404 fallback page.
 - **💼 Dedicated Work Experience:** Career timeline highlighting software engineering roles and internships with company details, duration, tech tags, and project deliverables.
-- **🚀 Project Showcase:** Responsive 16:9 previews with hover zoom, tags, always-visible descriptions, and direct **Live Demo** & **Code** CTAs.
+- **🚀 Project Showcase:** Filterable portfolio (*All Projects*, *AI & GenAI*, *Mobile*, *Web Apps*) with live project counts, responsive previews with hover zoom, tech pills, and direct **Live Demo** & **Code** CTAs.
 - **🛠️ Interactive Bento Skills:** Categorized tech stack (*Frontend*, *Backend*, *Languages*, *Databases*, *DevOps/Tools*) with interactive filter tabs and tool counters.
 - **🎓 Academic Background:** Timeline roadmap with degree milestones and Information Science & Engineering specialization.
 - **📬 Contact Hub:** 2-column layout featuring an interactive **One-Click "Copy Email"** card, location/availability metadata, and a glassmorphic contact form with in-UI validation and feedback.
-- **🤖 Built-in Assistant (SuBot):** Rule-based interactive chatbot providing instant answers about skills, projects, and contact info.
+- **🤖 Built-in Assistant (SuBot):** Rule-based interactive chatbot with quick-prompt suggestion chips, typing indicator, and rich formatted replies (bold text, line breaks, and clickable links) covering skills, projects, experience, and contact info.
 - **🔄 Smart Anti-Cache System:** Integrated cache buster and automatic legacy service worker purger to guarantee visitors always see the latest build without manually clearing browser data.
 
 ---
@@ -36,7 +37,7 @@ A modern, high-performance developer portfolio built with **React 19**, **Vite**
 | **Build Tool & Bundler** | [Vite 7](https://vitejs.dev/) |
 | **Animations & Interactions**| [Framer Motion 12](https://www.framer.com/motion/) |
 | **Icons** | [Lucide React](https://lucide.dev/) |
-| **Styling & Layout** | [Bootstrap 5](https://getbootstrap.com/), [React-Bootstrap](https://react-bootstrap.github.io/), Modern CSS Glassmorphism |
+| **Styling & Layout** | [Tailwind CSS v4](https://tailwindcss.com/), Modern CSS Glassmorphism |
 | **Routing** | [React Router DOM v6](https://reactrouter.com/) |
 | **Form Handling & Email** | [EmailJS Browser SDK](https://www.emailjs.com/) |
 | **Typing Effect** | [React-Typed](https://github.com/ssbeefeater/react-typed) |
@@ -103,21 +104,22 @@ http://localhost:5173
 ├── src/
 │   ├── assets/             # Component-specific styles
 │   ├── components/         # Reusable UI components
-│   │   ├── common/         # Buttons, badges, headings, and motion reveals
+│   │   ├── common/         # Section headings, pill buttons, and skill badges
 │   │   ├── EducationCard   # Academic milestone card
 │   │   ├── ExperienceCard  # Career role card
 │   │   ├── ProjectCard     # Showcase project card
 │   │   ├── SkillsCard      # Bento skill item with label
+│   │   ├── ChatBot         # Interactive SuBot assistant & message renderer
 │   │   └── ContactForm     # Interactive contact form
 │   ├── data/               # Centralized data sources (projects, skills, bio)
-│   ├── hook/               # Custom hooks (form handling, hover, chatbot)
-│   ├── pages/              # Main route views (Header, About, Projects, Skills, etc.)
-│   ├── routes/             # App routing configuration
-│   ├── utils/              # Helper utilities & constants
+│   ├── hook/               # Custom hooks (form handling, chatbot)
+│   ├── pages/              # Lazy-loaded route views (Header, About, Projects, Skills, NotFound, etc.)
+│   ├── routes/             # App routing, ScrollToTop & Suspense configuration
+│   ├── utils/              # Helper utilities, constants & SuBot rules
 │   ├── App.css             # Design system & glassmorphic styling
 │   ├── index.jsx           # App entry point with cache buster
 │   └── index.css           # Global reset
-├── index.html              # HTML shell with Google Fonts & anti-cache tags
+├── index.html              # HTML shell with Google Fonts, SEO/OG & anti-cache tags
 ├── vite.config.js          # Vite configuration & server cache rules
 └── package.json            # Project dependencies & scripts
 ```
@@ -130,7 +132,7 @@ http://localhost:5173
 - 🌐 **Portfolio:** [subramanya-portfolio.netlify.app](https://subramanya-portfolio.netlify.app)
 - 💼 **LinkedIn:** [linkedin.com/in/subramanyakshebbar](https://www.linkedin.com/in/subramanyakshebbar/)
 - 🐙 **GitHub:** [@SubramanyaKS](https://github.com/SubramanyaKS)
-- 🐦 **Twitter / X:** [@subbukshebbar](https://twitter.com/subbukshebbar)
+- 🐦 **Twitter / X:** [@DeveloperSubbu](https://twitter.com/DeveloperSubbu)
 - ✉️ **Email:** subramanyaks22@gmail.com
 
 ---

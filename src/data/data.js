@@ -4,13 +4,13 @@ import { Mail, X, Linkedin, Github, Youtube, Facebook, Instagram } from "lucide-
 export const projectsdata = [
   {
     id: 1,
-    title: "Pocket AI",
+    title: "Arivu AI",
     subtitle: "Offline Mobile AI Assistant",
     description: "An offline-first mobile AI assistant powered by on-device GGUF inference via embedded llama.cpp. Features full-duplex voice interaction (STT/TTS), local SQLite chat storage, and offline function calling for native device tools (alarms, battery diagnostics, reminders, and flashlight).",
     image: "/images/ai.jpg",
     techStack: ["Flutter", "Dart", "llama.cpp", "SQLite", "Riverpod"],
     categories: ["ai", "mobile"],
-    githubLink: "https://github.com/SubramanyaKS/PocketAI",
+    githubLink: "https://github.com/SubramanyaKS/ArivuAI",
     websiteLink: null,
     downloadLink: null,
   },

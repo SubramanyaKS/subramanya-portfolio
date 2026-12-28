@@ -1,16 +1,15 @@
 import React from "react";
 import EducationCard from "../components/EducationCard";
-import { Container, Row, Col } from "react-bootstrap";
 import { educationdata } from "../data/data";
 import Heading from "../components/common/Heading";
 import { motion } from "framer-motion";
 
 const Education = () => {
   return (
-    <section className="education-section py-5" id="education">
+    <section className="education-section py-12" id="education">
       <Heading title="Academic Background" />
-      <Container className="py-4">
-        <div className="text-center mb-5">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div className="text-center mb-10">
           <p className="education-intro-text mx-auto">
             My educational milestones in Computer Science, engineering fundamentals, and pre-university studies.
           </p>
@@ -38,7 +37,7 @@ const Education = () => {
             </motion.div>
           ))}
         </div>
-      </Container>
+      </div>
     </section>
   );
 };
