@@ -19,8 +19,7 @@ const ScrollToTop = () => {
 
 const PageLoader = () => (
   <div
-    className="d-flex justify-content-center align-items-center"
-    style={{ minHeight: "65vh" }}
+    className="flex justify-center items-center min-h-[65vh]"
     role="status"
     aria-label="Loading page"
   >

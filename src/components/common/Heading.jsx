@@ -2,7 +2,7 @@ import React from "react";
 
 const Heading = ({ title }) => {
   return (
-    <div className="modern-section-heading text-center mb-5">
+    <div className="modern-section-heading text-center mb-10">
       <h1 className="section-heading-title">
         <span className="heading-bracket">&lt;</span>
         <span className="heading-text">{title.trim()}</span>

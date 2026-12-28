@@ -1,6 +1,5 @@
 import React from "react";
 import { ReactTyped } from "react-typed";
-import { Row, Col, Container } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
 import SocialMediaIcons from "../components/SocialMediaIcons";
 import { headerdata } from "../data/data";
@@ -11,10 +10,10 @@ import { motion } from "framer-motion";
 
 const Header = () => {
   return (
-    <section className="main hero-section py-5">
-      <Container className="py-4">
-        <Row className="align-items-center min-vh-75 py-4">
-          <Col lg={7} md={12} className="py-3">
+    <section className="main hero-section py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center py-6">
+          <div className="lg:col-span-7">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -22,17 +21,17 @@ const Header = () => {
               className="hero-text-container"
             >
               {/* Status Badge */}
-              <div className="hero-status-pill mb-3">
+              <div className="hero-status-pill mb-4">
                 <span className="hero-status-dot" />
                 <span>Available for opportunities & projects</span>
               </div>
 
               {/* Greeting & Name */}
               <p className="hero-greeting mb-1">Hello, I'm</p>
-              <h1 className="hero-name mb-3">{headerdata.name}</h1>
+              <h1 className="hero-name mb-4">{headerdata.name}</h1>
 
               {/* Terminal typed string */}
-              <div className="hero-terminal-line mb-3">
+              <div className="hero-terminal-line mb-4">
                 <span className="terminal-prefix">&gt; </span>
                 <ReactTyped
                   className="hero-typed-text"
@@ -45,13 +44,13 @@ const Header = () => {
               </div>
 
               {/* Value Proposition */}
-              <p className="hero-tagline mb-4">
+              <p className="hero-tagline mb-6">
                 Software Engineer crafting scalable web applications, modern interactive UIs,
                 and AI-driven experiences with clean code and cutting-edge web technologies.
               </p>
 
               {/* Action Buttons */}
-              <div className="hero-cta-group mb-4">
+              <div className="hero-cta-group mb-6">
                 <NavLink to="/project" className="hero-btn hero-btn-primary">
                   <span>Explore Projects</span>
                   <ArrowRight size={16} />
@@ -81,9 +80,9 @@ const Header = () => {
                 <SocialMediaIcons />
               </div>
             </motion.div>
-          </Col>
+          </div>
 
-          <Col lg={5} md={12} className="py-3 text-center d-flex justify-content-center">
+          <div className="lg:col-span-5 flex justify-center">
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -91,9 +90,9 @@ const Header = () => {
             >
               <HeaderPhoto image={headerdata.image} />
             </motion.div>
-          </Col>
-        </Row>
-      </Container>
+          </div>
+        </div>
+      </div>
     </section>
   );
 };

@@ -4,7 +4,7 @@ import { Bot, X } from "lucide-react";
 const ChatBotHeader = ({ title, onClose }) => {
   return (
     <div className="modern-chatbot-header">
-      <div className="d-flex align-items-center gap-2">
+      <div className="flex items-center gap-2.5">
         <div className="chatbot-avatar-badge">
           <Bot size={18} />
         </div>

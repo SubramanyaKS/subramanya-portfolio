@@ -6,9 +6,10 @@
 [![GitHub issues](https://img.shields.io/github/issues/SubramanyaKS/subramanya-portfolio?style=for-the-badge)](https://github.com/SubramanyaKS/subramanya-portfolio/issues)
 ![React 19](https://img.shields.io/badge/React-19.0.0-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite 7](https://img.shields.io/badge/Vite-7.0.6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.0-black?style=for-the-badge&logo=framer&logoColor=blue)
 
-A modern, high-performance developer portfolio built with **React 19**, **Vite**, and **Framer Motion** — showcasing my software engineering experience, full-stack projects, and technical skill set.
+A modern, high-performance developer portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, and **Framer Motion** — showcasing my software engineering experience, full-stack projects, and technical skill set.
 
 🌐 **Live Demo:** [https://subramanya-portfolio.netlify.app](https://subramanya-portfolio.netlify.app)
 
@@ -36,7 +37,7 @@ A modern, high-performance developer portfolio built with **React 19**, **Vite**
 | **Build Tool & Bundler** | [Vite 7](https://vitejs.dev/) |
 | **Animations & Interactions**| [Framer Motion 12](https://www.framer.com/motion/) |
 | **Icons** | [Lucide React](https://lucide.dev/) |
-| **Styling & Layout** | [Bootstrap 5](https://getbootstrap.com/), [React-Bootstrap](https://react-bootstrap.github.io/), Modern CSS Glassmorphism |
+| **Styling & Layout** | [Tailwind CSS v4](https://tailwindcss.com/), Modern CSS Glassmorphism |
 | **Routing** | [React Router DOM v6](https://reactrouter.com/) |
 | **Form Handling & Email** | [EmailJS Browser SDK](https://www.emailjs.com/) |
 | **Typing Effect** | [React-Typed](https://github.com/ssbeefeater/react-typed) |

@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
 import ContactForm from "../components/ContactForm";
 import Heading from "../components/common/Heading";
 import { motion } from "framer-motion";
@@ -13,7 +12,6 @@ import {
   Linkedin,
   Twitter,
   Youtube,
-  Send,
 } from "lucide-react";
 import { links } from "../utils/constant";
 
@@ -44,7 +42,7 @@ const Contact = () => {
       name: "Twitter / X",
       href: links.twitterLink,
       icon: Twitter,
-      username: "@DeveloperSubbu",
+      username: "@subbukshebbar",
     },
     {
       name: "YouTube",
@@ -55,12 +53,12 @@ const Contact = () => {
   ];
 
   return (
-    <section className="contact-page py-5" id="contact">
+    <section className="contact-page py-12" id="contact">
       <Heading title="Get In Touch" />
-      <Container className="py-4">
-        <Row className="g-5 align-items-start">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Direct Info & Social Channels */}
-          <Col lg={5} md={12}>
+          <div className="lg:col-span-5">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -68,21 +66,21 @@ const Contact = () => {
               transition={{ duration: 0.5 }}
               className="contact-info-panel"
             >
-              <div className="contact-badge mb-3">
+              <div className="contact-badge mb-4">
                 <span className="contact-badge-dot" />
                 <span>Let's Connect</span>
               </div>
 
-              <h2 className="contact-panel-title mb-3">
+              <h2 className="contact-panel-title mb-4">
                 Let's discuss your next project or role
               </h2>
-              <p className="contact-panel-desc mb-4">
+              <p className="contact-panel-desc mb-6">
                 Whether you're looking for a frontend or full-stack developer, have an inquiry about my work,
                 or want to collaborate on open-source, I'm just a message away.
               </p>
 
               {/* Quick Copy Email Card */}
-              <div className="contact-email-card mb-4" onClick={handleCopyEmail}>
+              <div className="contact-email-card mb-6" onClick={handleCopyEmail}>
                 <div className="email-card-icon">
                   <Mail size={20} />
                 </div>
@@ -110,7 +108,7 @@ const Contact = () => {
               </div>
 
               {/* Location & Timezone info */}
-              <div className="contact-detail-items mb-4">
+              <div className="contact-detail-items mb-6">
                 <div className="detail-item">
                   <MapPin size={18} className="detail-icon" />
                   <div>
@@ -130,7 +128,7 @@ const Contact = () => {
 
               {/* Social Channels */}
               <div className="contact-social-section">
-                <h4 className="social-section-title mb-3">Connect on Social Platforms</h4>
+                <h4 className="social-section-title mb-4">Connect on Social Platforms</h4>
                 <div className="social-links-grid">
                   {socialLinks.map((item) => {
                     const IconComponent = item.icon;
@@ -155,10 +153,10 @@ const Contact = () => {
                 </div>
               </div>
             </motion.div>
-          </Col>
+          </div>
 
           {/* Right Column: Contact Form */}
-          <Col lg={7} md={12}>
+          <div className="lg:col-span-7">
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -167,9 +165,9 @@ const Contact = () => {
             >
               <ContactForm />
             </motion.div>
-          </Col>
-        </Row>
-      </Container>
+          </div>
+        </div>
+      </div>
     </section>
   );
 };

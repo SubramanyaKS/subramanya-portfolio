@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { projectsdata } from "../data/data.js";
 import ProjectCard from "../components/ProjectCard.jsx";
-import { Col, Container, Row } from "react-bootstrap";
 import Heading from "../components/common/Heading.jsx";
 import { motion, AnimatePresence } from "framer-motion";
 import PillButton from "../components/common/PillButton.jsx";
@@ -28,10 +27,10 @@ const Projects = () => {
       : projectsdata.filter((p) => p.categories?.includes(filterId)).length;
 
   return (
-    <section className="project py-5" id="project">
+    <section className="project py-12" id="project">
       <Heading title="Projects" />
-      <Container className="py-3">
-        <div className="text-center mb-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div className="text-center mb-6">
           <p className="skills-intro-text mx-auto">
             Featured builds spanning offline on-device AI, Generative AI interfaces,
             cross-platform Flutter apps, and modern web applications.
@@ -39,7 +38,7 @@ const Projects = () => {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="skills-filter-tabs mb-5">
+        <div className="skills-filter-tabs mb-10">
           {projectFilters.map((tab) => {
             const Icon = tab.icon;
             const isActive = activeFilter === tab.id;
@@ -66,30 +65,23 @@ const Projects = () => {
             exit={{ opacity: 0, y: -14 }}
             transition={{ duration: 0.25 }}
           >
-            <Row className="g-4 justify-content-center">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {filteredProjects.map((project, i) => (
-                <Col
+                <motion.div
                   key={project.id}
-                  xs={12}
-                  md={6}
-                  lg={4}
-                  className="d-flex align-items-stretch"
+                  className="w-full flex"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.35, delay: (i % 3) * 0.08 }}
                 >
-                  <motion.div
-                    className="w-100 d-flex"
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.35, delay: (i % 3) * 0.08 }}
-                  >
-                    <ProjectCard data={project} />
-                  </motion.div>
-                </Col>
+                  <ProjectCard data={project} />
+                </motion.div>
               ))}
-            </Row>
+            </div>
           </motion.div>
         </AnimatePresence>
 
-        <div className="text-center mt-5">
+        <div className="text-center mt-12">
           <PillButton
             OnClick={() =>
               window.open(
@@ -98,11 +90,11 @@ const Projects = () => {
                 "noopener,noreferrer"
               )
             }
-            title="View More on GitHub "
+            title="View More on GitHub"
             Icon={ArrowBigRight}
           />
         </div>
-      </Container>
+      </div>
     </section>
   );
 };
