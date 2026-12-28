@@ -3,9 +3,9 @@ export const links = {
   githubLink: "https://github.com/SubramanyaKS",
   linkedinLink: "https://www.linkedin.com/in/subramanyakshebbar/",
   youtubeLink: "https://www.youtube.com/@subramanyakshebbar/",
-  twitterLink: "https://twitter.com/subbukshebbar",
+  twitterLink: "https://twitter.com/DeveloperSubbu",
   instagramLink: "",
-  facebookLink: "https://www.facebook.com/profile.php?id=100070944345090",
+  facebookLink: "",
   gmailLink: "mailto:subramanyaks22@gmail.com",
 };
 
