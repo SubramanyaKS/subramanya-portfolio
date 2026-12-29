@@ -24,6 +24,7 @@ export const skillImage = {
   javascript: "https://img.icons8.com/color/48/000000/javascript--v1.png",
   react: "https://img.icons8.com/ultraviolet/48/000000/react--v1.png",
   nextjs: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
+  tailwindcss: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
   flutter: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg",
   streamlit: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg",
   vscode: "https://img.icons8.com/color/48/000000/visual-studio-code-2019.png",

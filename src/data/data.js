@@ -97,6 +97,7 @@ export const webskills = [
   { id: 3, name: "JavaScript", image: skillImage.javascript },
   { id: 4, name: "React", image: skillImage.react },
   { id: 5, name: "Next.js", image: skillImage.nextjs },
+  { id: 6, name: "Tailwind CSS", image: skillImage.tailwindcss },
 ];
 
 export const ide = [
@@ -232,9 +233,9 @@ export const headerdata = {
   image: "/images/avatar.png",
   name: "SUBRAMANYA K S",
   typedarr: [
-    "Learner",
-    "Developer",
-    "Simple Coder",
+    "Software Engineer",
+    "Flutter & AI Developer",
+    "Full-Stack Engineer",
     "MERN Stack Developer",
     "Open Source Contributor",
   ],
@@ -267,5 +268,41 @@ export const educationdata = [
     specification: "General High School Studies",
     year: "2015 - 2016",
     status: "Completed",
+  },
+];
+
+export const certificationsdata = [
+  {
+    id: 1,
+    title: "Claude Certified Architect – Foundations",
+    code: "CCAR-F",
+    issuer: "Anthropic",
+    date: "Dec 17, 2026",
+    validity: "Expires Dec 17, 2027",
+    summary:
+      "Validates practical architecture for production LLM systems, agentic orchestration, Model Context Protocol (MCP), and Claude Code workflows.",
+    credentialUrl: "https://www.credly.com/badges/d60d3ef9-6d58-4b12-9335-71ba03d09fb0",
+  },
+  {
+    id: 2,
+    title: "Microsoft Certified: Azure AI Fundamentals",
+    code: "AI-901",
+    issuer: "Microsoft",
+    date: "Sep 25, 2026",
+    validity: "No Expiration",
+    summary:
+      "Covers core AI and machine learning workloads, generative AI solutions, Microsoft Foundry, and Azure AI services.",
+    credentialUrl: "https://learn.microsoft.com/en-us/users/subramanyaks-5649/credentials/6ded10b57adf6251",
+  },
+  {
+    id: 3,
+    title: "Generative AI Leader",
+    code: "GAIL",
+    issuer: "Google Cloud",
+    date: "Oct 11, 2025",
+    validity: "Expires Oct 11, 2028",
+    summary:
+      "Demonstrates foundational expertise in enterprise Generative AI strategy, Google Cloud AI solutions, and responsible AI practices.",
+    credentialUrl: "https://www.credly.com/badges/df211e51-e8a4-46b2-9057-f502a7541ab5",
   },
 ];

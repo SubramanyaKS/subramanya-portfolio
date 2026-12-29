@@ -42,7 +42,7 @@ const Contact = () => {
       name: "Twitter / X",
       href: links.twitterLink,
       icon: Twitter,
-      username: "@subbukshebbar",
+      username: "@DeveloperSubbu",
     },
     {
       name: "YouTube",

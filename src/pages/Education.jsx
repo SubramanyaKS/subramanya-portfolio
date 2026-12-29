@@ -1,6 +1,7 @@
 import React from "react";
 import EducationCard from "../components/EducationCard";
-import { educationdata } from "../data/data";
+import CertificationCard from "../components/CertificationCard";
+import { educationdata, certificationsdata } from "../data/data";
 import Heading from "../components/common/Heading";
 import { motion } from "framer-motion";
 
@@ -36,6 +37,31 @@ const Education = () => {
               </div>
             </motion.div>
           ))}
+        </div>
+
+        {/* Certifications Section */}
+        <div className="mt-16 pt-6" id="certifications">
+          <Heading title="Certifications" />
+          <div className="text-center mb-10">
+            <p className="education-intro-text mx-auto">
+              Industry-recognized AI and cloud credentials across Anthropic, Google Cloud, and Microsoft Azure.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {certificationsdata.map((cert, idx) => (
+              <motion.div
+                key={cert.id}
+                className="w-full flex"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: idx * 0.1 }}
+              >
+                <CertificationCard data={cert} />
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
